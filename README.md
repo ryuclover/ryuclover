@@ -47,6 +47,13 @@
 </picture>
 </a>
 
+<a href="https://github.com/ryuclover/Olympus-painel">
+<picture>
+  <source media="(max-width: 560px)" srcset="./assets/terminal/project-olympus-mobile.svg?v=5">
+  <img src="./assets/terminal/project-olympus.svg?v=5" width="100%" alt="Olympus Painel — Da descoberta de empresas à gestão comercial. Leads, mapa, Kanban, reuniões e contratos. React · Electron · Python / Flask · SQLite">
+</picture>
+</a>
+
 <a href="https://github.com/ryuclover/Masquerada">
 <picture>
   <source media="(max-width: 560px)" srcset="./assets/terminal/project-masquerada-mobile.svg?v=5">

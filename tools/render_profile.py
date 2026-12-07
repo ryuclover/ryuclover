@@ -25,6 +25,9 @@ PROJECTS = [
     ('beehost','BeeHost','CLOUD / GAMES','FULL STACK',
      ['Do checkout PIX ao servidor Minecraft.','Vitrine, provisionamento e painel do cliente.'],
      'React · Node.js · Asaas · Daytona · PaperMC','https://github.com/ryuclover/BeeHost'),
+    ('olympus', 'Olympus Painel', 'PROSPECÇÃO / CRM', 'DESKTOP + WEB',
+     ['Da descoberta de empresas à gestão comercial.', 'Leads, mapa, Kanban, reuniões e contratos.'],
+     'React · Electron · Python / Flask · SQLite', 'https://github.com/ryuclover/Olympus-painel'),
     ('masquerada','Masquerada','COMUNICAÇÃO / P2P','DESKTOP',
      ['Conexões entre pessoas, de ponto a ponto.','Mensagens, voz, tela e histórico local.'],
      'Electron · React · WebRTC · SQLite','https://github.com/ryuclover/Masquerada'),
@@ -131,6 +134,7 @@ def card(project,index,mobile=False):
         'wide':['Extensão para editar no wide.video.','Drive, importações e clipes vinculados.'],
         'photopea':['Edição por seleção com IA no Photopea.','Resultado em uma nova camada.'],
         'fast':['Comparador de passagens de ônibus.','Alertas de preço, ID Jovem e extensão.'],
+        'olympus':['Prospecção e gestão de leads.','Mapa, Kanban, reuniões e contratos.'],
         'beehost':['Hospedagem de servidores Minecraft.','Checkout PIX e provisionamento em nuvem.'],
         'masquerada':['Comunicação desktop de ponto a ponto.','Mensagens, voz e compartilhamento de tela.'],
     }
@@ -138,7 +142,7 @@ def card(project,index,mobile=False):
     s+=txt(w-x,41,'↗',21,GREEN,text_anchor='end')
     if mobile:
         s+=txt(x,78,concise[slug][0],15)+txt(x,101,concise[slug][1],15,MUTED)
-        short={'wide':'TypeScript · Browser Extension','photopea':'React · TypeScript · SDXL','fast':'Next.js · TypeScript · Extensão','beehost':'React · Node.js · Daytona','masquerada':'Electron · WebRTC · SQLite'}
+        short={'olympus':'React · Electron · Flask','wide':'TypeScript · Browser Extension','photopea':'React · TypeScript · SDXL','fast':'Next.js · TypeScript · Extensão','beehost':'React · Node.js · Daytona','masquerada':'Electron · WebRTC · SQLite'}
         s+=txt(x,141,short[slug],12,MUTED)
     else:
         s+=txt(x,76,' '.join(concise[slug]),16)
