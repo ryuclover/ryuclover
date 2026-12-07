@@ -19,10 +19,10 @@
 
 ## Projetos em destaque
 
-<a href="https://github.com/ryuclover/Olympus-painel">
+<a href="https://github.com/ryuclover/fastbus">
 <picture>
-  <source media="(max-width: 560px)" srcset="./assets/terminal/project-olympus-mobile.svg?v=5">
-  <img src="./assets/terminal/project-olympus.svg?v=5" width="100%" alt="Olympus Painel — Da descoberta de empresas à gestão comercial. Leads, mapa, Kanban, reuniões e contratos. React · Electron · Python / Flask · SQLite">
+  <source media="(max-width: 560px)" srcset="./assets/terminal/project-fast-mobile.svg?v=6">
+  <img src="./assets/terminal/project-fast.svg?v=6" width="100%" alt="FastBus — Compare passagens de ônibus de várias empresas. Alertas de preço, ID Jovem e busca pelo seu navegador. Next.js · TypeScript · Extensão MV3 · Web Scraping">
 </picture>
 </a>
 
@@ -37,34 +37,6 @@
 <picture>
   <source media="(max-width: 560px)" srcset="./assets/terminal/project-photopea-mobile.svg?v=5">
   <img src="./assets/terminal/project-photopea.svg?v=5" width="100%" alt="Photopea AI Studio — Da seleção do canvas a uma nova camada. Edição com IA, prévia e ajustes de borda. React · TypeScript · SDXL · Hugging Face">
-</picture>
-</a>
-
-<a href="https://github.com/ryuclover/BeeHost">
-<picture>
-  <source media="(max-width: 560px)" srcset="./assets/terminal/project-beehost-mobile.svg?v=5">
-  <img src="./assets/terminal/project-beehost.svg?v=5" width="100%" alt="BeeHost — Do checkout PIX ao servidor Minecraft. Vitrine, provisionamento e painel do cliente. React · Node.js · Asaas · Daytona · PaperMC">
-</picture>
-</a>
-
-<a href="https://github.com/ryuclover/Fast-Travel">
-<picture>
-  <source media="(max-width: 560px)" srcset="./assets/terminal/project-fast-mobile.svg?v=5">
-  <img src="./assets/terminal/project-fast.svg?v=5" width="100%" alt="Fast-Travel — Menos abas. Mais caminhos para viajar. Comparação de passagens e busca ID Jovem. Next.js · TypeScript · APIs · Web Scraping">
-</picture>
-</a>
-
-<a href="https://github.com/ryuclover/Serapeu">
-<picture>
-  <source media="(max-width: 560px)" srcset="./assets/terminal/project-serapeu-mobile.svg?v=5">
-  <img src="./assets/terminal/project-serapeu.svg?v=5" width="100%" alt="Serapeu — Conhecimento que vira passo a passo. Tutoriais, comunidade e controle de acesso. Next.js · Supabase · PostgreSQL · Vitest">
-</picture>
-</a>
-
-<a href="https://github.com/ryuclover/Masquerada">
-<picture>
-  <source media="(max-width: 560px)" srcset="./assets/terminal/project-masquerada-mobile.svg?v=5">
-  <img src="./assets/terminal/project-masquerada.svg?v=5" width="100%" alt="Masquerada — Conexões entre pessoas, de ponto a ponto. Mensagens, voz, tela e histórico local. Electron · React · WebRTC · SQLite">
 </picture>
 </a>
 
