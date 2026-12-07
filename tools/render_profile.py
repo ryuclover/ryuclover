@@ -22,6 +22,12 @@ PROJECTS = [
     ('photopea', 'Photopea AI Studio', 'IMAGEM / IA', 'EXPERIMENTAL',
      ['Da seleção do canvas a uma nova camada.', 'Edição com IA, prévia e ajustes de borda.'],
      'React · TypeScript · SDXL · Hugging Face', 'https://github.com/ryuclover/photopea-ai-studio'),
+    ('beehost','BeeHost','CLOUD / GAMES','FULL STACK',
+     ['Do checkout PIX ao servidor Minecraft.','Vitrine, provisionamento e painel do cliente.'],
+     'React · Node.js · Asaas · Daytona · PaperMC','https://github.com/ryuclover/BeeHost'),
+    ('masquerada','Masquerada','COMUNICAÇÃO / P2P','DESKTOP',
+     ['Conexões entre pessoas, de ponto a ponto.','Mensagens, voz, tela e histórico local.'],
+     'Electron · React · WebRTC · SQLite','https://github.com/ryuclover/Masquerada'),
 ]
 
 def txt(x, y, value, size=16, color=WHITE, **attrs):
@@ -125,12 +131,14 @@ def card(project,index,mobile=False):
         'wide':['Extensão para editar no wide.video.','Drive, importações e clipes vinculados.'],
         'photopea':['Edição por seleção com IA no Photopea.','Resultado em uma nova camada.'],
         'fast':['Comparador de passagens de ônibus.','Alertas de preço, ID Jovem e extensão.'],
+        'beehost':['Hospedagem de servidores Minecraft.','Checkout PIX e provisionamento em nuvem.'],
+        'masquerada':['Comunicação desktop de ponto a ponto.','Mensagens, voz e compartilhamento de tela.'],
     }
     s=txt(x,41,name,24 if mobile else 27,WHITE,font_weight='700')
     s+=txt(w-x,41,'↗',21,GREEN,text_anchor='end')
     if mobile:
         s+=txt(x,78,concise[slug][0],15)+txt(x,101,concise[slug][1],15,MUTED)
-        short={'wide':'TypeScript · Browser Extension','photopea':'React · TypeScript · SDXL','fast':'Next.js · TypeScript · Extensão'}
+        short={'wide':'TypeScript · Browser Extension','photopea':'React · TypeScript · SDXL','fast':'Next.js · TypeScript · Extensão','beehost':'React · Node.js · Daytona','masquerada':'Electron · WebRTC · SQLite'}
         s+=txt(x,141,short[slug],12,MUTED)
     else:
         s+=txt(x,76,' '.join(concise[slug]),16)

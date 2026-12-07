@@ -40,6 +40,20 @@
 </picture>
 </a>
 
+<a href="https://github.com/ryuclover/BeeHost">
+<picture>
+  <source media="(max-width: 560px)" srcset="./assets/terminal/project-beehost-mobile.svg?v=5">
+  <img src="./assets/terminal/project-beehost.svg?v=5" width="100%" alt="BeeHost — Do checkout PIX ao servidor Minecraft. Vitrine, provisionamento e painel do cliente. React · Node.js · Asaas · Daytona · PaperMC">
+</picture>
+</a>
+
+<a href="https://github.com/ryuclover/Masquerada">
+<picture>
+  <source media="(max-width: 560px)" srcset="./assets/terminal/project-masquerada-mobile.svg?v=5">
+  <img src="./assets/terminal/project-masquerada.svg?v=5" width="100%" alt="Masquerada — Conexões entre pessoas, de ponto a ponto. Mensagens, voz, tela e histórico local. Electron · React · WebRTC · SQLite">
+</picture>
+</a>
+
 <p>
 <picture>
   <source media="(max-width: 560px)" srcset="./assets/terminal/stats-mobile.svg?v=5">
